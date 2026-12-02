@@ -13,6 +13,19 @@ Roteiro de reprodução da jornada realizada pelo grupo: criação da conta, con
 
 **Validação:** acesso ao console e à área Billing and Cost Management. Na execução de referência, a conta tinha plano gratuito e US$ 100 de créditos disponíveis; isso não é garantia de gratuidade.
 
+## 1.1. Acessar novamente a conta existente — experiência de login
+
+Em 01/12/2026, o acesso ao ambiente original foi recuperado pela opção **Change to new experience**, na página de login do [Console AWS](https://console.aws.amazon.com/), utilizando a autenticação original vinculada ao Google.
+
+1. Abra o Console AWS.
+2. Se aparecer o aviso sobre a atualização do login, clique em **Change to new experience**.
+3. Utilize a mesma identidade e método de autenticação empregados no cadastro original.
+4. Confirme a região Ohio e a existência do bucket e da tabela antes de realizar alterações.
+
+O AWS Builder ID e o usuário root tradicional são identidades distintas; o acesso ao perfil Builder ID, por si só, não comprova acesso aos recursos AWS. A experiência de login pode variar conforme a conta.
+
+**Atenção:** se o e-mail não for reconhecido na tela tradicional de root, não inicie outro cadastro. Na experiência relatada, esse caminho iniciou um cadastro adicional, interrompido após informar e-mail e senha. Se isso acontecer, abandone o cadastro incompleto e confira eventuais mensagens de ativação; não encerre a conta original. Se houver indicação de suspensão, confirme qual conta está sendo acessada e procure o suporte AWS antes de pagar ou alterar o plano.
+
 ## 2. Configurar orçamento
 
 1. Abra Billing and Cost Management > Budgets > Create budget.
