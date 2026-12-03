@@ -240,3 +240,6 @@ Mantenha os recursos necessários até a revisão coletiva e eventual gravação
 O vídeo demonstrativo permanece reservado à conclusão coletiva do grupo.
 
 Referências oficiais para dúvidas: [AWS S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html), [Athena](https://docs.aws.amazon.com/athena/latest/ug/what-is.html), [AWS Budgets](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html).
+
+## 14. Evolução para AWS Glue e Medallion
+Após concluir o fluxo original, siga o [guia complementar de AWS Glue e Medallion](GUIA_GLUE_MEDALLION.md). Ele detalha IAM, prefixos Bronze/Silver/Gold, notebook interativo, testes, catalogação, validação Athena e encerramento. A orientação anterior de que não é necessário Glue Crawler continua válida; o novo fluxo utiliza Glue Studio e sessões Spark, não crawler. Preserve o ambiente original como referência de reconciliação.
