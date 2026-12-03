@@ -24,3 +24,16 @@
 
 ## Encerramento
 Revise custos e remova recursos desnecessários após a entrega. Não publique credenciais ou dados individuais. Consulte o [índice de evidências](../docs/README.md).
+
+## Extensão principal: AWS Glue / Medallion
+Consulte o [guia detalhado](GUIA_GLUE_MEDALLION.md) e o [notebook revisado](../notebooks/03_analise_churn_aws_glue.ipynb).
+
+| Camada | Localização relativa S3 | Formato |
+|---|---|---|
+| Bronze | bronze/customers/ | CSV |
+| Silver | silver/customers/ | Parquet |
+| Gold | gold/churn/ | Parquet |
+
+Glue 5.0, dois workers G.1X, idle timeout 10 minutos, Ohio. Role de referência AWSGlueServiceRole-BankChurn. Catálogo separado bank_churn_medallion_db: uma tabela Silver, 16 analíticas Gold e dois relatórios. Sem crawler. Os prefixos data/ e athena-results/ e o banco original permanecem intactos.
+
+Em 03/12/2026, a validação reportada no Athena confirmou as 19 tabelas, os indicadores Silver e Gold, a auditoria e os testes estatísticos. Sessões encerradas; custo estimado Glue US$ 0,99 antes de créditos, sujeito a faturamento posterior. O notebook revisado não foi reexecutado integralmente. Conferência específica final do orçamento pendente.
