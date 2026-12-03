@@ -19,7 +19,7 @@ Base: 10.000 clientes, 2.037 churn, 7.963 retidos (20,37%).
 Investigar motivos de saída na Alemanha, nos grupos de 40–59 anos e entre clientes inativos com um produto. Avaliar a composição dos pequenos grupos com três e quatro produtos antes de generalizar. Não usar gênero como regra discriminatória. Associações não demonstram causalidade.
 
 ## Auditoria
-A execução reportada do notebook de auditoria apresentou 16/16 consultas equivalentes e nenhuma divergência. Os [CSV publicados](tables/) e [registros de auditoria](audit/) foram aceitos para a entrega ao grupo após conferência parcial de 10 dos 18 arquivos com os conteúdos de referência. A identidade integral com as exportações originais não foi certificada. Utilize os arquivos originais para repetir a auditoria automatizada.
+A execução reportada do notebook de auditoria apresentou 16/16 consultas equivalentes e nenhuma divergência. Os [CSV publicados](tables/) e [registros de auditoria](audit/) foram verificados integralmente por hash Git blob contra os arquivos originais disponíveis: 18/18 idênticos. Os 16 CSVs também coincidem textualmente com as referências Glue. Consulte a [auditoria final](../docs/AUDITORIA_FINAL.md).
 
 ## Limitações
 Sem período de observação ou moeda especificados. Testes exploratórios sem ajuste de multiplicidade; grupos pequenos exigem cautela.
@@ -34,4 +34,4 @@ Na execução reportada de 03/12/2026, Spark SQL reproduziu as 16 consultas (52 
 | Ponto-bisserial score | -0,027094 | 0,006738 |
 | Welch salário | 1,203368 | 0,228925 |
 
-Os quatro p-valores passaram na comparação com referências (rtol=1e-6, atol=0). V de Cramér gênero 0,1065 e score 0,0267. Significância não implica relevância prática ou causalidade. A tabela gold_testes_estatisticos apresentou quatro validações true. Os CSVs históricos não foram substituídos; permanece a ressalva de conferência parcial descrita acima. A versão revisada do notebook não foi reexecutada integralmente.
+Os quatro p-valores passaram na comparação com referências (rtol=1e-6, atol=0). V de Cramér gênero 0,1065 e score 0,0267. Significância não implica relevância prática ou causalidade. A tabela gold_testes_estatisticos apresentou quatro validações true. Os CSVs históricos foram preservados e a conferência integral confirmou sua identidade. A versão revisada do notebook não foi reexecutada integralmente.
