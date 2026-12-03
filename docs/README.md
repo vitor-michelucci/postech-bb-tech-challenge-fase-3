@@ -15,3 +15,10 @@ As 11 imagens foram localizadas no GitHub.
 - Vídeo demonstrativo de até cinco minutos: pendente para conclusão pelo grupo.
 
 Não publicar credenciais, identificadores desnecessários ou registros individuais.
+
+## Extensão Medallion — dezembro de 2026
+- [Notebook AWS Glue revisado](../notebooks/03_analise_churn_aws_glue.ipynb).
+- [Guia de reprodução e validação](../aws/GUIA_GLUE_MEDALLION.md).
+- Execução reportada: Bronze, Silver e Gold, 19 tabelas, 16 consultas reconciliadas e quatro testes validados; sessões encerradas.
+- Evidências originais preservadas. Por decisão do grupo, não foram solicitadas novas capturas para esta extensão.
+- A apresentação disponível acima corresponde à etapa anterior; atualização Medallion e vídeo ainda pendentes.
