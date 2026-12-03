@@ -37,3 +37,6 @@ Consulte o [guia detalhado](GUIA_GLUE_MEDALLION.md) e o [notebook revisado](../n
 Glue 5.0, dois workers G.1X, idle timeout 10 minutos, Ohio. Role de referência AWSGlueServiceRole-BankChurn. Catálogo separado bank_churn_medallion_db: uma tabela Silver, 16 analíticas Gold e dois relatórios. Sem crawler. Os prefixos data/ e athena-results/ e o banco original permanecem intactos.
 
 Em 03/12/2026, a validação reportada no Athena confirmou as 19 tabelas, os indicadores Silver e Gold, a auditoria e os testes estatísticos. Sessões encerradas; custo estimado Glue US$ 0,99 antes de créditos, sujeito a faturamento posterior. O notebook revisado não foi reexecutado integralmente. Conferência específica final do orçamento pendente.
+
+## Registro final
+[Versões dos ambientes](../docs/AMBIENTES_EXECUCAO.md) e [auditoria de integridade](../docs/AUDITORIA_FINAL.md). Encerramento documental sem nova execução ou alteração da infraestrutura. Preserve os recursos até a entrega e confira o orçamento específico.
