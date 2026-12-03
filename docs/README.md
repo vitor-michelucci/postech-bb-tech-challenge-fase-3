@@ -23,3 +23,8 @@ Não publicar credenciais, identificadores desnecessários ou registros individu
 - Execução reportada: Bronze, Silver e Gold, 19 tabelas, 16 consultas reconciliadas e quatro testes validados; sessões encerradas.
 - Evidências originais preservadas. Por decisão do grupo, não foram solicitadas novas capturas para esta extensão.
 - A apresentação Medallion está publicada nos dois formatos acima; vídeo ainda pendente.
+
+## Encerramento técnico
+- [Auditoria final de integridade (20 arquivos)](AUDITORIA_FINAL.md).
+- [Ambientes e versões registrados](AMBIENTES_EXECUCAO.md).
+- Desenvolvimento técnico concluído; vídeo obrigatório reservado ao grupo. Sem nova execução AWS.
