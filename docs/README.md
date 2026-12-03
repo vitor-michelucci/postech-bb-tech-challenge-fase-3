@@ -11,7 +11,8 @@ As 11 imagens foram localizadas no GitHub.
 - Scripts SQL: [sql/](../sql/).
 - Resultados agregados: [results/tables/](../results/tables/).
 - Registros de auditoria: [results/audit/](../results/audit/).
-- Apresentação executiva: [PowerPoint](apresentacao/Tech_Challenge_Fase3_Executiva.pptx) | [PDF](apresentacao/Tech_Challenge_Fase3_Executiva.pdf).
+- Apresentação executiva Medallion: [PowerPoint](apresentacao/Tech_Challenge_Fase3_Medallion.pptx) | [PDF](apresentacao/Tech_Challenge_Fase3_Medallion.pdf).
+- Versão anterior: [PowerPoint](apresentacao/Tech_Challenge_Fase3_Executiva.pptx) | [PDF](apresentacao/Tech_Challenge_Fase3_Executiva.pdf).
 - Vídeo demonstrativo de até cinco minutos: pendente para conclusão pelo grupo.
 
 Não publicar credenciais, identificadores desnecessários ou registros individuais.
@@ -21,4 +22,4 @@ Não publicar credenciais, identificadores desnecessários ou registros individu
 - [Guia de reprodução e validação](../aws/GUIA_GLUE_MEDALLION.md).
 - Execução reportada: Bronze, Silver e Gold, 19 tabelas, 16 consultas reconciliadas e quatro testes validados; sessões encerradas.
 - Evidências originais preservadas. Por decisão do grupo, não foram solicitadas novas capturas para esta extensão.
-- A apresentação disponível acima corresponde à etapa anterior; atualização Medallion e vídeo ainda pendentes.
+- A apresentação Medallion está publicada nos dois formatos acima; vídeo ainda pendente.
