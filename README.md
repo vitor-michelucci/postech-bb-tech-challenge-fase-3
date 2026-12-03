@@ -24,8 +24,9 @@ Analisar churn bancário com SQL e Python e reproduzir as análises na AWS. Proj
 4. Confira os relatórios gerados. A execução reportada apresentou 100% de equivalência.
 
 ## Entregáveis acadêmicos
-- [Apresentação executiva (PDF)](docs/apresentacao/Tech_Challenge_Fase3_Executiva.pdf)
-- [Apresentação editável (PPTX)](docs/apresentacao/Tech_Challenge_Fase3_Executiva.pptx)
+- [Apresentação executiva Medallion (PDF)](docs/apresentacao/Tech_Challenge_Fase3_Medallion.pdf)
+- [Apresentação Medallion editável (PPTX)](docs/apresentacao/Tech_Challenge_Fase3_Medallion.pptx)
+- Versão anterior: [PDF](docs/apresentacao/Tech_Challenge_Fase3_Executiva.pdf) | [PPTX](docs/apresentacao/Tech_Challenge_Fase3_Executiva.pptx).
 - Vídeo demonstrativo: pendente para conclusão pelo grupo.
 
 ## Navegação
@@ -61,4 +62,4 @@ flowchart LR
 - Bronze: CSV original com SHA-256 verificado; Silver: 10.000 clientes tipados; Gold: 16 análises e dois relatórios.
 - Validação reportada: 16/16 consultas, 52 linhas, quatro testes estatísticos, 19 tabelas catalogadas e cinco verificações Athena aprovadas.
 - Banco separado: bank_churn_medallion_db. O banco original bank_churn_db permanece preservado.
-- Notebook revisado após execução, sem nova execução integral. Apresentação anterior permanece disponível, aguardando atualização Medallion; vídeo pendente.
+- Notebook revisado após execução, sem nova execução integral. Apresentação Medallion publicada em PDF e PPTX; versão anterior preservada; vídeo pendente.
