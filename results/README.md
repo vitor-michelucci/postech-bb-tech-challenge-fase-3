@@ -23,3 +23,15 @@ A execução reportada do notebook de auditoria apresentou 16/16 consultas equiv
 
 ## Limitações
 Sem período de observação ou moeda especificados. Testes exploratórios sem ajuste de multiplicidade; grupos pequenos exigem cautela.
+
+## Reconciliação adicional — AWS Glue Medallion
+Na execução reportada de 03/12/2026, Spark SQL reproduziu as 16 consultas (52 linhas), com contagens exatas e tolerância absoluta de 0,01 para medidas arredondadas. As tabelas Gold foram gravadas em Parquet e o relatório gold_auditoria recuperado pelo Athena apresentou 16 status OK. A verificação Silver e gold_q02 confirmou os indicadores originais.
+
+| Teste | Estatística | P-valor |
+|---|---:|---:|
+| Qui-quadrado gênero | 113,4491 | 1,720415e-26 |
+| Qui-quadrado score | 7,1206 | 0,129650 |
+| Ponto-bisserial score | -0,027094 | 0,006738 |
+| Welch salário | 1,203368 | 0,228925 |
+
+Os quatro p-valores passaram na comparação com referências (rtol=1e-6, atol=0). V de Cramér gênero 0,1065 e score 0,0267. Significância não implica relevância prática ou causalidade. A tabela gold_testes_estatisticos apresentou quatro validações true. Os CSVs históricos não foram substituídos; permanece a ressalva de conferência parcial descrita acima. A versão revisada do notebook não foi reexecutada integralmente.
