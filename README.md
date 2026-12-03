@@ -41,7 +41,7 @@ Analisar churn bancário com SQL e Python e reproduzir as análises na AWS. Proj
 Análise exploratória bivariada, sem inferência causal. Período e moeda não informados; segmentos pequenos e testes sem ajuste por multiplicidade. Não usar associações como regras automáticas de decisão.
 
 ## Publicação
-O repositório é público. Não inclui o CSV individual. Os CSVs agregados publicados foram aceitos para a entrega ao grupo após conferência parcial de 10 dos 18 arquivos com os conteúdos de referência. Não foi certificada identidade integral com as exportações originais; para reprodução automatizada, utilize as exportações originais do Athena. As 11 imagens de evidências foram localizadas no repositório.
+O repositório é público. Não inclui o CSV individual. A auditoria final confirmou identidade por hash Git blob dos 16 CSVs Athena, dois relatórios de auditoria e duas apresentações Medallion (20/20). Consulte o [registro de integridade](docs/AUDITORIA_FINAL.md). As 11 imagens de evidências foram localizadas no repositório.
 
 ## Evolução do projeto — Medallion (03/12/2026)
 A implementação principal passou a utilizar AWS Glue 5.0 / PySpark e S3 em três camadas, preservando o fluxo original como referência independente.
@@ -63,3 +63,6 @@ flowchart LR
 - Validação reportada: 16/16 consultas, 52 linhas, quatro testes estatísticos, 19 tabelas catalogadas e cinco verificações Athena aprovadas.
 - Banco separado: bank_churn_medallion_db. O banco original bank_churn_db permanece preservado.
 - Notebook revisado após execução, sem nova execução integral. Apresentação Medallion publicada em PDF e PPTX; versão anterior preservada; vídeo pendente.
+
+## Encerramento técnico
+Desenvolvimento técnico concluído em 03/12/2026. [Auditoria final](docs/AUDITORIA_FINAL.md) | [Ambientes de execução registrados](docs/AMBIENTES_EXECUCAO.md). Vídeo obrigatório reservado ao grupo; conferência específica do orçamento pendente. Não houve nova execução AWS nem submissão à FIAP nesta etapa.
