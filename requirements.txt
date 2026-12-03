@@ -1,4 +1,6 @@
-# Dependências diretas; versões exatas são registradas na seção 8 do notebook.
+# Dependências diretas do fluxo local (não é lockfile).
+# Versões observadas: docs/AMBIENTES_EXECUCAO.md.
+# Não instalar este conjunto sobre o runtime gerenciado AWS Glue.
 pandas
 numpy
 duckdb
