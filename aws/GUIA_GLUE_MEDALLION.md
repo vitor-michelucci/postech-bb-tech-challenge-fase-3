@@ -94,4 +94,4 @@ Na execução de referência, duas sessões encerradas (Stopped e Timeout), cons
 - [ ] Notebook salvo e sessão encerrada.
 - [ ] Custos conferidos.
 
-Não são exigidas novas capturas para esta extensão conforme decisão do grupo; preserve evidências anteriores. Vídeo e atualização da apresentação permanecem pendentes.
+Não são exigidas novas capturas para esta extensão conforme decisão do grupo; preserve evidências anteriores. Apresentação Medallion publicada: [PDF](../docs/apresentacao/Tech_Challenge_Fase3_Medallion.pdf) | [PPTX](../docs/apresentacao/Tech_Challenge_Fase3_Medallion.pptx). Vídeo permanece pendente.
